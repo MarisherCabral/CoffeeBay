@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Coffee Bay | Signature Drink</title>
+  <link rel="stylesheet" href="css/features.css">
+  <script src="features.js" defer></script>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="images/logo.jfif" alt="Coffee Bay Logo">
+    <h1><span class="white-text">Coffee</span> Bay</h1>
+  </div>
+
+  <nav>
+    <a href="index.html" >Home</a>
+    <a href="features.html" class="active">Features</a>
+    <a href="products.html">Products</a>
+    <a href="cart.html">Cart</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="search-bar">
+    <input
+      type="text"
+      id="search"
+      placeholder="Search drinks..."
+      onkeyup="searchProducts()"
+    >
+  </div>
+</header>
+
+<!--  HERO SECTION -->
+<section class="hero">
+  <div class="hero-overlay"></div>
+  <img src="images/features-hero.jpg" alt="Coffee Bay Features" class="hero-img">
+  <div class="hero-content">
+    <h1>Signature Coffee Creations</h1>
+    <p>Explore our handcrafted drinks and discover why Coffee Bay is a local favorite.</p>
+  </div>
+</section>
+
+<section class="feature-slideshow">
+  <h2>Our Signature Coffees</h2>
+
+  <div class="slides">
+    <div class="slide active">
+      <img src="images/spanish-latte.png" alt="Spanish Latte">
+      <div class="caption">
+        <h3>Spanish Latte</h3>
+        <p>Rich espresso layered with velvety milk and caramelized sweetness — perfect for slow mornings or late-night talks.</p>
+        <ul>
+          <li>Fresh local beans roasted daily</li>
+          <li>Perfect milk-to-coffee ratio</li>
+          <li>Served hot or iced</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="images/caramel-macchiato.png" alt="Caramel Macchiato">
+      <div class="caption">
+        <h3>Caramel Macchiato</h3>
+        <p>A delightful balance of steamed milk, smooth espresso, and a drizzle of buttery caramel.</p>
+        <ul>
+          <li>House-made caramel sauce</li>
+          <li>Rich crema on top</li>
+          <li>Best paired with croissants</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="images/mocha.png" alt="Classic Mocha">
+      <div class="caption">
+        <h3>Classic Mocha</h3>
+        <p>Decadent chocolate meets bold espresso, topped with silky whipped cream for a comforting treat.</p>
+        <ul>
+          <li>Premium cocoa blend</li>
+          <li>Velvety steamed milk</li>
+          <li>Optional dark chocolate shavings</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button class="prev">❮</button>
+    <button class="next">❯</button>
+  </div>
+
+  <div class="dots"></div>
+</section>
+
+<section class="meet-barista">
+  <div class="barista-image">
+    <img src="images/barista.jpg" alt="Coffee Bay Barista">
+  </div>
+
+  <div class="barista-content">
+    <h2>Meet Our Barista</h2>
+    <p>
+      At <strong>Coffee Bay</strong>, every cup is an artwork. Our head barista
+      carefully selects locally sourced beans, perfects the roast, and pours with
+      precision to bring out rich, layered flavors. From silky latte art to bold espresso shots,
+      we’re passionate about elevating your coffee experience.
+    </p>
+    <a href="products.html" class="btn-learn">Menu</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-left">
+      <h2>
+      <span class="white-text">Coffee</span>
+      <span class="red-text">Bay</span>
+      </h2>
+      <p>
+        Coffee Bay is your cozy coffee hub in Angeles City. Fresh brews, artisanal
+        pastries, and a welcoming community space.
+      </p>
+      <div class="social-icons">
+        <a href="#"><img src="images/facebook.png" alt="Facebook"></a>
+        <a href="#"><img src="images/twitter.png" alt="Twitter"></a>
+        <a href="#"><img src="images/instagram.png" alt="Instagram"></a>
+      </div>
+    </div>
+
+    <div class="footer-info">
+      <h3>Contact Info</h3>
+      <p>📍 Fil-Am Friendship Hwy, Angeles, Pampanga</p>
+      <p>📞 0956 332 3300</p>
+      <p>✉ coffeebaytoby@gmail.com</p>
+    </div>
+
+    <div class="footer-hours">
+      <h3>Opening Hours</h3>
+      <p>Monday – Friday: 8AM – 8PM</p>
+      <p>Saturday: 9AM – 4PM</p>
+      <p>Sunday: Closed</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Coffee Bay | Angeles City, Pampanga</p>
+  </div>
+</footer>
+</body>
+</html>

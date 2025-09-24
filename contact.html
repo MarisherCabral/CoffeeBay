@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Coffee Bay | Contact Us</title>
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<header>
+  <div class="logo">
+    <img src="images/logo.jfif" alt="Coffee Bay Logo">
+    <h1><span class="white-text">Coffee</span> Bay</h1>
+  </div>
+
+  <nav>
+    <a href="index.html" >Home</a>
+    <a href="features.html">Features</a>
+    <a href="products.html">Products</a>
+    <a href="cart.html">Cart</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
+
+  <div class="search-bar">
+    <input
+      type="text"
+      id="search"
+      placeholder="Search drinks..."
+      onkeyup="searchProducts()"
+    >
+  </div>
+</header>
+
+<section class="contact-section">
+  <h2>Contact Us</h2>
+
+  <!-- Left Contact Info -->
+  <div class="contact-info">
+    <h3>Get in Touch</h3>
+    <p class="intro">We’d love to hear from you! Reach out for inquiries, orders, or just to say hello.</p>
+
+    <p><i class="fas fa-envelope"></i> coffeebaytoby@gmail.com</p>
+    <p><i class="fas fa-phone"></i> 0956 332 3300</p>
+    <p><i class="fas fa-map-marker-alt"></i> Fil-Am Friendship Hwy, Angeles, Pampanga</p>
+  </div>
+
+  <!-- Right Form -->
+  <div class="contact-form">
+    <h3>Online Inquiry</h3>
+    <form>
+      <input type="text" name="name" placeholder="Name" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="tel" name="phone" placeholder="Phone" required>
+      <select name="interest">
+        <option value="">Select An Interest</option>
+        <option value="coffee">Coffee Orders</option>
+        <option value="events">Events</option>
+        <option value="partnerships">Partnerships</option>
+      </select>
+      <textarea name="message" placeholder="Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<section class="map">
+  <iframe
+    src="https://www.google.com/maps/embed?pb=..."
+    allowfullscreen=""
+    loading="lazy">
+  </iframe>
+</section>
+
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-left">
+      <h2>
+      <span class="white-text">Coffee</span>
+      <span class="red-text">Bay</span>
+      </h2>
+      <p>
+        Coffee Bay is your cozy coffee hub in Angeles City. Fresh brews, artisanal
+        pastries, and a welcoming community space.
+      </p>
+      <div class="social-icons">
+        <a href="#"><img src="images/facebook.png" alt="Facebook"></a>
+        <a href="#"><img src="images/twitter.png" alt="Twitter"></a>
+        <a href="#"><img src="images/instagram.png" alt="Instagram"></a>
+      </div>
+    </div>
+
+    <div class="footer-info">
+      <h3>Contact Info</h3>
+      <p>📍 Fil-Am Friendship Hwy, Angeles, Pampanga</p>
+      <p>📞 0956 332 3300</p>
+      <p>✉ coffeebaytoby@gmail.com</p>
+    </div>
+
+    <div class="footer-hours">
+      <h3>Opening Hours</h3>
+      <p>Monday – Friday: 8AM – 8PM</p>
+      <p>Saturday: 9AM – 4PM</p>
+      <p>Sunday: Closed</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Coffee Bay | Angeles City, Pampanga</p>
+  </div>
+</footer>
+</body>
+</html>

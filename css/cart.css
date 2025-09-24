@@ -1,0 +1,284 @@
+/* ===== Landing Page ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #1b1b1b;
+  color: #f5f5f5;
+  line-height: 1.7;
+}
+/* ===== UNIVERSAL HEADER ===== */
+header {
+  background: black;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid #3b2e2e;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.white-text {
+  color: #fff;   /* white */
+}
+
+
+/* --- Logo Section --- */
+header .logo {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+header .logo img {
+  height: 48px;
+}
+
+header .logo h1 {
+  font-size: 1.5rem;
+  color: red; /* coffee gold */
+  letter-spacing: 1px;
+}
+
+/* --- Navigation Links --- */
+header nav {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+header nav a {
+  color: #d1bfa7;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+header nav a:hover,
+header nav a.active {
+  color: #fff;
+}
+
+/* --- Search Bar --- */
+header .search-bar {
+  margin-left: 2rem;
+}
+
+header .search-bar input {
+  width: 240px;
+  padding: 0.4rem 0.8rem;
+  border: 2px solid #3b2e2e;
+  border-radius: 6px;
+  background: #1e1e1e;
+  color: #eee;
+  font-size: 0.95rem;
+}
+
+header .search-bar input::placeholder {
+  color: #aaa;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  header {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  header .search-bar {
+    width: 100%;
+    margin-top: 0.8rem;
+    text-align: center;
+  }
+  header .search-bar input {
+    width: 90%;
+  }
+}
+
+
+/* ===== CART SECTION ===== */
+.cart-items {
+  background: #1e1e1e;
+  padding: 2rem;
+  max-width: 800px;
+  margin: 2rem auto;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+.cart-items h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: #d4a373;
+}
+
+#cartContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #2c2c2c;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+}
+
+.cart-item img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.item-info {
+  flex: 1;
+  margin-left: 1rem;
+}
+
+.item-info h4 {
+  margin: 0 0 0.3rem;
+  font-size: 1rem;
+  color: #fff;
+}
+
+.item-info p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #d1bfa7;
+}
+
+.remove-btn {
+  background: none;
+  border: none;
+  color: #d4a373;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.remove-btn:hover {
+  color: #f0c27b;
+}
+
+.total {
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-align: right;
+  margin-bottom: 1rem;
+}
+
+#checkoutBtn {
+  display: block;
+  width: 100%;
+  background: #6b4f4f;
+  color: #fff;
+  border: none;
+  padding: 0.9rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#checkoutBtn:hover {
+  background: #8b6b6b;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #000000; /* dark coffee brown */
+  color: #f5f5f5;
+  padding: 40px 20px 20px;
+  font-size: 0.95rem;
+}
+
+.white-text {
+  color: #ffffff;
+}
+
+.red-text {
+  color: #e63946; /* nice red shade */
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-left,
+.footer-info,
+.footer-hours {
+  flex: 1;
+  margin: 5px 20px;
+  min-width: 250px;
+}
+
+.footer-left h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.footer-left p {
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.social-icons img {
+  width: 28px;
+  height: 28px;
+  filter: brightness(0) invert(1); /* makes icons white */
+  transition: 0.3s ease;
+}
+
+.social-icons img:hover {
+  transform: scale(1.1);
+}
+
+.footer-info h3,
+.footer-hours h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.footer-info p,
+.footer-hours p {
+  margin: 5px 0;
+}
+
+.footer-bottom {
+  border-top: .5px solid #444;
+  margin-top: 20px;
+  padding-top: 10px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #ccc;
+}
+
+.footer-bottom p {
+  margin: 1px 0;
+}
+
+
+
+

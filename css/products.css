@@ -1,0 +1,340 @@
+/* ===== Landing Page ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #1b1b1b;
+  color: #f5f5f5;
+  line-height: 1.7;
+}
+/* ===== UNIVERSAL HEADER ===== */
+header {
+  background: black;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid #3b2e2e;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.white-text {
+  color: #fff;   /* white */
+}
+
+
+/* --- Logo Section --- */
+header .logo {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+header .logo img {
+  height: 48px;
+}
+
+header .logo h1 {
+  font-size: 1.5rem;
+  color: red; /* coffee gold */
+  letter-spacing: 1px;
+}
+
+/* --- Navigation Links --- */
+header nav {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+header nav a {
+  color: #d1bfa7;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+header nav a:hover,
+header nav a.active {
+  color: #fff;
+}
+
+/* --- Search Bar --- */
+header .search-bar {
+  margin-left: 2rem;
+}
+
+header .search-bar input {
+  width: 240px;
+  padding: 0.4rem 0.8rem;
+  border: 2px solid #3b2e2e;
+  border-radius: 6px;
+  background: #1e1e1e;
+  color: #eee;
+  font-size: 0.95rem;
+}
+
+header .search-bar input::placeholder {
+  color: #aaa;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  header {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  header .search-bar {
+    width: 100%;
+    margin-top: 0.8rem;
+    text-align: center;
+  }
+  header .search-bar input {
+    width: 90%;
+  }
+}
+
+
+/* ====== PRODUCT SECTIONS ====== */
+.product-section {
+  padding: 3rem 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.product-section h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #d4a373;                  /* warm coffee gold */
+  font-weight: 700;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #2c2c2c;
+  padding-bottom: 0.5rem;
+}
+
+/* ====== PRODUCT GRID ====== */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.8rem;
+}
+
+/* ====== PRODUCT CARD ====== */
+.product-card {
+  background: #1e1e1e;
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.45);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 16px rgba(0, 0, 0, 0.5);
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;        /* fixed height for uniform cards */
+  object-fit: cover;    /* crop + keep aspect ratio */
+  object-position: center;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.product-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.4rem;
+  color: #ffffff;
+}
+
+.product-card p {
+  font-size: 1rem;
+  margin-bottom: 0.6rem;
+  color: #c2b59b;                  /* latte beige */
+}
+
+/* ====== RATING ====== */
+.rating {
+  font-size: 1.2rem;
+  margin: 0.4rem 0 0.8rem;
+  cursor: pointer;
+  color: #777;
+  transition: color 0.2s;
+}
+
+.rating:hover {
+  color: #d4a373;                 /* coffee gold on hover */
+}
+
+/* ====== ADD TO CART BUTTON ====== */
+.btn-add {
+  display: inline-block;
+  background: #6b4f4f;             /* dark mocha */
+  color: #fff;
+  padding: 0.6rem 1.4rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn-add:hover {
+  background: #8b6b6b;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 600px) {
+  .product-card img {
+    height: 150px;
+  }
+  .product-section h2 {
+    font-size: 1.6rem;
+  }
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  position: relative;
+  height: 60vh; /* Adjust banner height */
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* makes the image cover the section */
+  z-index: 0;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* dark overlay */
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  padding: 0 20px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+
+/* ===== FOOTER ===== */
+footer {
+  background: #000000; /* dark coffee brown */
+  color: #f5f5f5;
+  padding: 40px 20px 20px;
+  font-size: 0.95rem;
+}
+
+.white-text {
+  color: #ffffff;
+}
+
+.red-text {
+  color: #e63946; /* nice red shade */
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-left,
+.footer-info,
+.footer-hours {
+  flex: 1;
+  margin: 5px 20px;
+  min-width: 250px;
+}
+
+.footer-left h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.footer-left p {
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.social-icons img {
+  width: 28px;
+  height: 28px;
+  filter: brightness(0) invert(1); /* makes icons white */
+  transition: 0.3s ease;
+}
+
+.social-icons img:hover {
+  transform: scale(1.1);
+}
+
+.footer-info h3,
+.footer-hours h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.footer-info p,
+.footer-hours p {
+  margin: 5px 0;
+}
+
+.footer-bottom {
+  border-top: .5px solid #444;
+  margin-top: 20px;
+  padding-top: 10px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #ccc;
+}
+
+.footer-bottom p {
+  margin: 1px 0;
+}
